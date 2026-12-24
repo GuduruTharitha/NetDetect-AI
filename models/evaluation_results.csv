@@ -1,0 +1,2 @@
+Model,Accuracy,Precision,Recall,F1 Score,Correct Predictions,Incorrect Predictions
+Random Forest,0.9866666666666667,0.9875,0.9866666666666667,0.9867395096996615,296,4

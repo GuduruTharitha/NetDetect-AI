@@ -1,0 +1,11 @@
+                    precision    recall  f1-score   support
+
+       DNS Failure       1.00      1.00      1.00        60
+      High Latency       1.00      0.95      0.97        60
+Network Congestion       0.94      1.00      0.97        60
+    Normal Network       1.00      1.00      1.00        60
+       Packet Loss       1.00      0.98      0.99        60
+
+          accuracy                           0.99       300
+         macro avg       0.99      0.99      0.99       300
+      weighted avg       0.99      0.99      0.99       300

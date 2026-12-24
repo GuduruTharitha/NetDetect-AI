@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private network measurements
+dataset/real_network_data.csv
+dataset/connectivity_diagnostics.csv
+dataset/live_session_data.csv
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE settings
+.vscode/
+
+# Generated personal reports
+NetDetect_AI_Diagnosis_Report.txt
