@@ -237,5 +237,31 @@ KIIT University
 
 ---
 
+## 📸 Application Screenshots
+
+### NetDetect AI Dashboard
+
+![Homepage](screenshots/homepage.png)
+
+### AI Network Fault Prediction
+
+![Fault Prediction](screenshots/prediction.png)
+
+### Intelligent Troubleshooting
+
+![Troubleshooting](screenshots/troubleshooting.png)
+
+### Network Monitoring
+
+![Network Monitoring](screenshots/monitoring.png)
+
+### Machine Learning Performance
+
+![Model Performance](screenshots/model_performance.png)
+
+### Confusion Matrix
+
+![Confusion Matrix](screenshots/confusion_matrix.png)
+
 Developed as a practical portfolio project integrating
 Machine Learning, Computer Networks and Software Development.
